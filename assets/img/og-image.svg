@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0D0D0D"/>
+  <path d="M0 525L231 426L426 495L628 372L846 447L1200 285V630H0V525Z" fill="#171717"/>
+  <path d="M0 568L182 510L356 540L612 420L861 495L1200 357V630H0V568Z" fill="#202020"/>
+  <rect x="74" y="74" width="1052" height="482" rx="32" stroke="#8B6F47" stroke-width="2"/>
+  <text x="92" y="244" fill="#F4E6D1" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700">Constructions Molinos SA</text>
+  <text x="92" y="316" fill="#C9B18E" font-family="Arial, Helvetica, sans-serif" font-size="30">Entreprise générale · Gros œuvre · Rénovation · Coordination</text>
+  <text x="92" y="400" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="24">Basée à Cugy VD · Chemin des Dailles 14</text>
+</svg>
